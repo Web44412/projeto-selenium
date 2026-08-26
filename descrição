@@ -1,0 +1,9 @@
+# Projeto de Automação Web com Python e Selenium
+
+Este projeto foi desenvolvido em **Python utilizando a biblioteca Selenium** para automatizar tarefas em páginas web. A aplicação é capaz de abrir o navegador, acessar sites, preencher formulários, realizar cliques, consultar informações e executar processos repetitivos de forma automática.
+
+O sistema foi estruturado para reduzir tarefas manuais, aumentar a produtividade e diminuir erros durante a execução dos processos. Também foram utilizados recursos como **WebDriver, seletores CSS/XPath, tratamento de exceções e esperas explícitas**, garantindo maior estabilidade na automação.
+
+Como resultado, o projeto permite automatizar um fluxo completo de navegação web, podendo ser adaptado para processos como **cadastros, consultas, testes automatizados, coleta de informações e rotinas administrativas**.
+
+**Tecnologias utilizadas:** Python, Selenium, WebDriver, HTML, CSS e XPath.
